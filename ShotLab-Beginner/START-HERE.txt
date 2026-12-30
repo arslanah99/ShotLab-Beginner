@@ -1,0 +1,86 @@
+SHOTLAB   /   Beginner edition for Apple Silicon Macs
+
+A three-pointer should add three points. On the original scoreboard it
+can add eight. Find out why, fix the scoring function and check both apps.
+
+1. Open Start-Here.html in a web browser. Use the numbered chapters and
+   copy buttons in order. The included page is local. Software downloads
+   need an internet connection. The working example uses macOS 15 or newer.
+
+2. To see the basketball demo immediately, open ShotLab-Preview.html.
+   To analyze and rebuild it, use the compiled program from step 2 of the
+   guide. The preview alone will not produce the executable.
+
+3. To begin, put the whole ShotLab-Beginner folder in Downloads.
+   Press Command Space, type Terminal and press Return. Run these lines
+   one at a time, pressing Return after each.
+
+   cd "$HOME/Downloads/ShotLab-Beginner"
+   bash check.command
+
+   If your folder name differs, type cd and a space, drag the extracted
+   project folder into Terminal, press Return and run the check line.
+   The check installs nothing. Review scripts before running them.
+
+The guide covers first-time setup for the compiler, Homebrew, Ghidra,
+Java, Unsloth Desktop, Qwen, OpenCode, Node.js and REA. For the manual
+route, use steps 1 through 5, then 11 and 12. For AI, use all twelve.
+
+IF YOU ALREADY HAVE A DIAGNOSIS
+Leave the OpenCode chat with the REA result open. Quit old ShotLab windows.
+In Terminal press Command T to open a new tab. Enter the project folder.
+
+   cd "$HOME/Downloads/ShotLab-Beginner"
+
+If you just extracted this folder, build the original here first.
+
+   bash build.command
+
+The three numbers in the diagnosis describe the bug. In the same OpenCode
+chat, select Build and paste the contents of Fix.txt. Approve only the new
+fixed.c file beside the staged shot. Leave shot alone.
+
+Return to the Terminal tab in ShotLab-Beginner and run the following for
+the latest connect.command session in this folder.
+
+   bash rebuild.command
+
+For a file from an earlier session, type bash rebuild.command and a space,
+drag that fixed.c file into Terminal, then press Return. If you have only
+the function in chat, use this command instead.
+
+   bash rebuild.command --paste
+
+Only paste the C function after the script asks. Include the closing brace
+and press Return. Review the proposed function, type build and press
+Return. See step 12 of Start-Here.html for a manual example and test steps.
+
+WHAT THE SCRIPTS DO
+check.command       Inventory only. A missing global rea is OK.
+build.command       Compile the app with Apple tools into out/Original.
+inspect.command     Stage a read-only file called shot and open Ghidra.
+setup-rea.command   Offers to download REA via npx, then with approval
+                    can register REA in your OpenCode user settings.
+                    --preview shows a plan. --check tests registration.
+                    Both modes can download and run the npm package.
+connect.command     Wait for REA in a fresh folder with a copy of shot.
+                    If REA is missing, type local only if you approve
+                    creating a temporary project setting and running
+                    rea-agents@7.2.0 via npx. This may download REA.
+                    After connection, type copy and then go. Check
+                    /models and /mcps before pasting in OpenCode.
+                    The temporary directory is not a sandbox.
+rebuild.command     Read fixed.c from the latest OpenCode session or
+                    accept a path or --paste. Show the proposed
+                    change before compiling a separate Rebuilt app.
+
+The native app is built locally. The example uses the same interface
+and main program for both builds. Only the award function changes.
+The test checks all 2,163 shot and clock combinations against the value of
+the shot. A successful repair fixes 11 cases and keeps 2,152 unchanged.
+In each app, click Reset, 10s and 3 PTS. Original shows +8 and Rebuilt +3.
+Previous builds move to out/history. The new C file and comparison are in
+out/Rebuilt. The UI fonts and their licenses are included in the project.
+
+Use the example program you built here. Keep agent permissions enabled
+and decline requests to run the file or access unrelated material.

@@ -1,0 +1,5 @@
+Treat the clock-dependent scoring you found as a bug in my ShotLab demo. Every made shot must earn its face value at every time. Use the Ghidra evidence from your REA analysis to explain the mistake in one sentence.
+
+For this step, use OpenCode's file writer to create only ./fixed.c beside the analyzed shot file. Leave the original file untouched. Do not use a shell, run anything, access other folders or call external services.
+
+Write the smallest correct C implementation of int award(int points, int seconds). Keep both parameter names. Use a single return of an argument, optionally marking an unused argument with a void cast. No includes, comments, helpers or main. Show the same function in your reply so I can review it. If you cannot write the file, say so and still give me the function to paste.

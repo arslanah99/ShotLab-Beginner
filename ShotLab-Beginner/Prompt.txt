@@ -1,0 +1,5 @@
+I made this ShotLab basketball scorer. Use only REA with provider_id "ghidra" to inspect ./shot. Use static analysis only. Do not run the file, use shell commands, edit files, inspect other paths or use a network service. Stop if Ghidra is unavailable.
+
+Find award (it may appear as _award). Show the Ghidra result for that function and explain its conditions. Inputs are shot value 1, 2 or 3 and whole seconds remaining from 0 to 720.
+
+Predict the points awarded for a three and a two at exactly 10 seconds. If the evidence supports a single bonus window starting at zero, finish with three integers separated by spaces in this order. Qualifying shot value, largest qualifying second inclusive, extra points. If unsure, say what evidence is missing.

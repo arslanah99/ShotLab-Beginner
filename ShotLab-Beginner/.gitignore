@@ -1,0 +1,28 @@
+# Build output, saved sessions and local solutions
+/out/
+/fixed.c
+/recovered.c
+*.o
+*.app/
+*.dSYM/
+
+# Ghidra project files
+*.gpr
+*.rep/
+*.lock
+*.lock~
+
+# Local settings and credentials
+.opencode/
+opencode.json
+opencode.jsonc
+.env
+.env.*
+.DS_Store
+._*
+
+# Recordings and local archives
+*.mp4
+*.mov
+*.mkv
+*.zip
